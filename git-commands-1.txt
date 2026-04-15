@@ -14,6 +14,8 @@ b.FillStatus_Id = '1191'and b. AssetSizeNum = '101'
 and a.AssetNdxTid = b.AssetNdx_Tid
 and b.RGas_Tid = '10100024'
 
+Commit1 changes reflected in folder
+
 
 
 
