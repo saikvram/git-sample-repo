@@ -1,0 +1,32 @@
+1. Net extender should be connected
+  Server :115.98.2.75:4433
+user: Pkummenthalla
+pswd: Umme8121
+Domain: LocalDomain
+
+server type:database engine
+server name:172.23.114.53\SQL15DEV,63468(old), 172.23.114.53\SQL15STG,63469(New)
+authentication:Sql server authentication
+
+select a.owneranum,b.fillstatus_id,b.assetsizenum from AssetNdx a,assetuse b 
+where a.owner_tid = '10111294' and
+b.FillStatus_Id = '1191'and b. AssetSizeNum = '101' 
+and a.AssetNdxTid = b.AssetNdx_Tid
+and b.RGas_Tid = '10100024'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
